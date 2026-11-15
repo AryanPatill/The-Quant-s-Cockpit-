@@ -5,7 +5,7 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-Active-success)
 
-> **An end-to-end financial analytics platform that ingests real-time market data, stores it in a SQL warehouse, and uses advanced mathematical modeling (Markowitz Optimization & Monte Carlo) to recommend optimal asset allocations.**
+> **An end-to-end financial analytics platform that ingests daily market data, stores it in a SQL warehouse, and uses advanced mathematical modeling (Markowitz Optimization & Monte Carlo) to recommend optimal asset allocations.**
 
 ---
 
@@ -23,7 +23,7 @@ While most stock trackers simply display price history, this engine acts as an a
 
 ### Key Capabilities
 * **Automated Data Pipeline:** A custom ETL script fetches OHLCV data from Yahoo Finance and incrementally updates a local SQL database to ensure zero redundancy.
-* **Quantitative "AI" Analyst:** Algorithms score assets based on Sharpe Ratio and Momentum, generating automatic "Buy/Sell" ratings.
+* **Rule-based Analyst:** Algorithms score assets based on Sharpe Ratio and Momentum, generating automatic "Buy/Sell" ratings.
 * **Portfolio Optimization:** Uses `scipy.optimize` to solve for the Efficient Frontier and maximize the Sharpe Ratio.
 * **Risk Forecasting:** Runs 1,000+ Monte Carlo simulations (Geometric Brownian Motion) to predict future portfolio performance and Value at Risk (VaR).
 
@@ -60,8 +60,8 @@ Portfolio_Optimizer/
 **1. Clone the Repository**
 
 ```bash
-git clone [https://github.com/yourusername/quants-cockpit.git](https://github.com/yourusername/quants-cockpit.git)
-cd quants-cockpit
+git clone [git clone https://github.com/AryanPatill/The-Quants-Cockpit.git)
+cd The-Quants-Cockpit
 
 ```
 
@@ -100,7 +100,7 @@ python -m streamlit run app.py
 * **Smart Ingestion:** The `ingest.py` script checks the database for the *last available date* for each stock and only fetches missing data. This reduces API load and speeds up updates.
 * **Normalized Schema:** Data is stored in relational tables (`Stock` -> `StockPrice`) to allow for complex SQL queries.
 
-### 2. 🧠 Quant AI Analyst
+### 2. 🧠 Rule-based Analyst
 
 * The system calculates the **Sharpe Ratio** (Return per unit of Risk) for selected assets.
 * **Logic:**
